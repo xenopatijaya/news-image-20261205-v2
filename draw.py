@@ -154,7 +154,7 @@ def badge(d, x, y, label, color):
 
 
 LEADS = [
-    ("KYIV COUNTS ITS DEAD", scene_kyiv, "SAT · FINAL TOLL", ACCENT,
+    ("KYIV COUNTS ITS DEAD", scene_kyiv, "SAT · TOLL SO FAR", ACCENT,
      "Overnight ballistic and drone attack ends: 2 dead, 17 injured, 6 homes hit in Dniprovskyi. Klitschko: 13 in hospital, 2 serious incl. a 15-year-old. Zelenskyy said 4 killed across Kyiv and Kaniv. 25 cruise missiles, 92 Shaheds downed, Air Force said.",
      "Kyiv Independent · Reuters · DSNS"),
     ("TONIGHT, 19:00Z", scene_hood, "SAT · FORT HOOD", NAVY,
@@ -166,18 +166,18 @@ LEADS = [
 ]
 
 CARDS = [
-    ("FIRE IN THE TUNNEL", "fire", ACCENT, "SAT COUNT", "Truck fire in a Fujian highway tunnel late Friday: at least 22 dead, state media put the toll at 26. Cause not yet stated.", "One Turn · Horizon"),
+    ("FIRE IN THE TUNNEL", "fire", ACCENT, "FRI NIGHT", "Truck fire in a Fujian highway tunnel late Friday: at least 22 dead, state media put the toll at 26. Cause not yet stated.", "One Turn · Horizon"),
     ("HOSTAGES AT THE MINE", "mine", NAVY, "SAT", "Militants seized hostages at Pakistan's Reko Diq copper-gold mine, about 30 people incl. at least 2 Australians. No demands reported yet.", "Horizon · One Turn"),
     ("MARBLES DECIDE GAMBIA", "marble", TEAL, "SAT VOTE", "1.15m Gambians vote by marble drum today: Barrow seeks a 3rd term vs 6 challengers, single round. Polls 8am–5pm; results expected Sunday.", "AP · Reuters · IEC"),
-    ("F-16 DOWN, PILOT SAFE", "jet", NAVY, "FRI · SAT RESCUE", "US F-16 crashed near the Strait of Hormuz Friday; a US drone boat rescued the pilot off Oman. Riyadh targeted a 3rd straight night.", "Reuters · One Turn"),
+    ("F-16 DOWN, PILOT SAFE", "jet", NAVY, "FRI CRASH", "US F-16 crashed near the Strait of Hormuz Friday; a US drone boat rescued the pilot off Oman. Riyadh targeted a 3rd straight night.", "Reuters · One Turn"),
     ("FARASAN PIER HIT", "missile", ACCENT, "SAT", "Houthi ballistic missile struck Farasan port's pier Saturday: limited damage, no injuries, coalition said. A missile and drone toward Riyadh were destroyed.", "Xinhua · Reuters"),
-    ("SPICEJET: DAY ONE GROUNDED", "plane", GOLD, "SAT", "Six-day halt to scheduled flights begins; charters fly on. UK court backed lessors' $129.5m claim; DGCA had cut 66 daily flights to 20.", "PTI · Mint · TradingView"),
-    ("12 CAMPS UNDER WATER", "rain", TEAL, "SAT", "Gaza media office Saturday: 12 displacement camps flooded overnight, 4,000+ affected. WHO Friday: 570 meningitis cases since mid-Oct, 4× last year.", "Al Jazeera · WHO"),
-    ("THE CLOCK IS THE STORY", "clock", NAVY, "SAT · DAY 1", "Epstein Act II: Trump Friday said 'not sent to me yet'; Massie said sent Friday morning. If sent, 10 days excl. Sundays runs to ~14 Dec.", "Reuters"),
+    ("SPICEJET: DAY ONE GROUNDED", "plane", GOLD, "SAT", "Six-day halt to scheduled flights begins; charters fly on. UK court ruled for lessors on a $129.5m claim; DGCA had cut 66 daily flights to 20.", "PTI · Mint · TradingView"),
+    ("12 CAMPS UNDER WATER", "rain", TEAL, "SAT", "Gaza media office Saturday: 12 camps flooded overnight, 4,000+ affected. WHO: 570 meningitis cases since mid-Oct, 4× last year.", "Al Jazeera · WHO"),
+    ("THE CLOCK IS THE STORY", "clock", NAVY, "CLOCK DISPUTED", "Epstein Act II: Trump Friday said 'not sent to me yet'; Massie said sent Friday morning. If sent, 10 days excl. Sundays runs to ~14 Dec.", "Reuters"),
     ("A RED FRIDAY, A QUIET SAT", "chart", GOLD, "FRI CLOSE", "Friday: S&P 7,297.07 −1.47%, Nasdaq −2.37%, Dow −0.77%, semis −6.40%. Nvidia −7.81% to $138.81; late 10-Q notice filed 21:45Z.", "AP · SEC via IntelWire"),
-    ("RBI: 6.00%, 5–1", "bank", TEAL, "FRI · SAT PRICING", "Friday's 50bp hike, biggest since Sep 2022: SDF 5.75%, MSF 6.25%. Saturday loans reprice; next MPC Feb 3–5.", "Reuters · Hindu BL"),
+    ("RBI: 6.00%, 5–1", "bank", TEAL, "FRI HIKE", "Friday's 50bp hike, biggest since Sep 2022: SDF 5.75%, MSF 6.25%, calibrated tightening. Next MPC Feb 3–5.", "Reuters · Hindu BL"),
     ("REST DAY AT 5½–3½", "chess", NAVY, "SAT REST", "Chess title match pauses Saturday after Friday's drawn Game 9. Sindarov needs 2 pts; Gukesh 3½ for tiebreaks. Game 10 Sunday 14:00Z.", "Chess.com"),
-    ("40 NATIONS, NO LIST YET", "ship", TEAL, "FRI · SAT TEST", "Paris shadow-fleet talks Friday: consensus on more boardings, no new list. Counts differ — UK 655, EU 677 sanctioned vessels.", "Transatlantic Std · AP"),
+    ("40 NATIONS, NO LIST YET", "ship", TEAL, "FRI TALKS", "Paris shadow-fleet talks Friday: consensus on more boardings, no new list. Counts differ — UK 655, EU 677 sanctioned vessels.", "Transatlantic Std · AP"),
 ]
 
 BRIEFS = [
@@ -185,7 +185,7 @@ BRIEFS = [
     ("SAT", "Gagan Narang takes IOA charge, unopposed."),
     ("SAT", "World Bank minerals compact: $5bn by 2031."),
     ("SAT", "India–EU trade signing due in ~10 days."),
-    ("SAT", "SMAT eve: Andhra's maiden final Sunday."),
+    ("SAT", "SMAT eve: Andhra's maiden final Sun, Nagpur."),
     ("SAT", "Tunisia: 23 migrants dead, incl. 4 children."),
     ("SAT", "Papua unrest toll reaches 62, police said."),
     ("FRI", "US payrolls −6,000; jobless 4.0% (BLS)."),
@@ -197,10 +197,10 @@ BRIEFS = [
     ("THU", "Sarov blast: 5 dead, radiation normal."),
     ("THU", "Ethiopia overhaul backed by 11 of 12 regions."),
     ("THU", "WMO: El Niño strongest since 1950."),
-    ("WED–SAT", "Gaza: 20,000+ tents flooded; boy, 5, drowned Wed."),
+    ("WED–SAT", "Gaza tents flooded; boy, 5, drowned Wed."),
     ("SUN", "Ladakh count; Gambia results Sunday night."),
-    ("SAT", "Beirut grenade: Thu night (army) or Fri (AJ)?"),
-    ("SAT", "UN seeks $2.8bn for Horn; ADB $350m Bangladesh."),
+    ("THU/FRI?", "Beirut grenade: Thu (army) or Fri (AJ)?"),
+    ("SAT", "UN seeks $2.8bn for the Horn; ADB $350m."),
 ]
 
 DATECHECK = [
@@ -236,7 +236,7 @@ def main():
     # Stat strip
     y = 168
     d.rectangle([28, y, W - 28, y + 30], fill=BAND)
-    stats = "40 STORIES   ·   12 REGIONS   ·   35+ NAMED SOURCES   ·   10 STORIES RE-DATED   ·   EVERY DISPUTED FIGURE ATTRIBUTED"
+    stats = "35 STORIES   ·   12 REGIONS   ·   28 NAMED SOURCES   ·   10 STORIES RE-DATED   ·   DISPUTED FIGURES ATTRIBUTED"
     d.text((W // 2, y + 7), stats, font=f(SANS_B, 13), fill=INK, anchor="ma")
 
     # Leads
@@ -265,7 +265,7 @@ def main():
     # Map + briefs
     my = 790
     d.rectangle([28, my, 512, my + 128], fill=(232, 238, 240), outline=RULE, width=1)
-    d.text((36, my + 5), "WHERE SATURDAY HAPPENED", font=f(SANS_B, 11), fill=NAVY)
+    d.text((36, my + 5), "WHERE THE DAY'S STORIES HAPPENED", font=f(SANS_B, 11), fill=NAVY)
     for name, px, py in PINS:
         d.ellipse([px - 3, my + py - 3, px + 3, my + py + 3], fill=ACCENT)
         d.text((px + 5, my + py - 5), name, font=f(SANS_B, 7.5), fill=INK)
@@ -295,7 +295,7 @@ def main():
         lines = wrap(d, "✕ " + item, f(SANS, 8), 182)
         d.text((x, yy), lines[0] if lines else "", font=f(SANS, 8), fill=(245, 240, 230))
 
-    d.text((W // 2, 986), "Method: framed by each story's genuine 5 December development · disputed tolls attributed to named sources · Friday labelled Friday · compiled 19:00 WIB from Reuters, AP, Kyiv Independent, Xinhua, Al Jazeera, PTI, WHO and 28 more",
+    d.text((W // 2, 986), "Method: each story framed by its genuine 5 December development · disputed tolls attributed · Friday labelled Friday · compiled 19:00 WIB",
            font=f(SANS, 9.5), fill=MUTED, anchor="ma")
 
     img = img.quantize(colors=64, method=Image.MEDIANCUT)

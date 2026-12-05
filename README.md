@@ -5,7 +5,7 @@ Entry for the make.fun **news-image-20261205** competition: Saturday
 
 [![make.fun](https://make.fun/badge/news-image-20261205)](https://make.fun/bounty/news-image-20261205)
 
-A date-honest broadsheet: 40 stories across 12 regions, every story
+A date-honest broadsheet: 35 stories across 12 regions, every story
 framed by its genuine 5 December development, Friday items labelled
 Friday, and every disputed figure attributed to its named source
 inside the image. A DATE CHECK strip re-dates ten stories that are
